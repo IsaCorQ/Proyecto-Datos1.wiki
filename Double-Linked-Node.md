@@ -1,0 +1,1 @@
+Esta clase nos permite agregar nodos a la lista doblemente enlazada de una manera que se logre conectar efectivamente a la Double Linked List.
