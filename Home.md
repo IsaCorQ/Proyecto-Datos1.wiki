@@ -4,3 +4,6 @@ El primer proyecto de algoritmos y bases de datos 1 se trata de crear un juego d
 
 Diagrama de arquitectura
 https://lucid.app/lucidchart/cadd7d3a-ace1-4bf5-b4d2-d2722bdcf0d5/edit?viewport_loc=153%2C-15%2C4440%2C2076%2C0_0&invitationId=inv_82c51116-141f-4135-947f-ddf2ff7d9f6c
+
+Azure
+https://dev.azure.com/gennel7/Proyecto1_Datos_Leonardo%C2%B4s%20Party
