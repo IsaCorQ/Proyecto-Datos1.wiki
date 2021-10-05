@@ -1,0 +1,1 @@
+Las listas doblemente enlazadas consisten en una estructura de datos lineal que tiene la particularidad de que los nodos de la lista tienen una referencia al nodo anterior, lo cual a diferencia de la lista simplemente enlazada que solo cuenta con nodos que referencian al nodo siguiente, esta estructura se puede devolver.
